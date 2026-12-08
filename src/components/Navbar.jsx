@@ -8,7 +8,7 @@ const Navbar = () => {
 
                 {/* Brand / Logo */}
                 <Link to="/" className="text-xl font-bold tracking-tight text-slate-900">
-                    Ali<span className="text-blue-600">.Dev</span>
+                    Tech<span className="text-blue-600">Labs</span>
                 </Link>
 
                 {/* Navigation Links */}

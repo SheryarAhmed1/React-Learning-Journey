@@ -16,11 +16,10 @@ const App = () => {
               path="/"
               element={
                 <div className="grid grid-cols-1 md:grid-cols-3 items-start justify-items-center gap-6 p-8 max-w-6xl mx-auto w-full">
-                  <ProductCards />
-                  <ProductCards />
-                  <ProductCards />
-                  <ProductCards />
-                  <ProductCards />
+                  <ProductCards img = "https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" name = 'Umar' role ='UI/UX Designer' location ='📍UAE' />
+                  <ProductCards img = "https://plus.unsplash.com/premium_photo-1689568126014-06fea9d5d341?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" name = "John" role = 'Frontend Developer' location ='📍Germany' />
+                  <ProductCards img = "https://plus.unsplash.com/premium_photo-1689977807477-a579eda91fa2?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" name = 'Ali' role ='Backend Developer' location ='📍Pakistan' />
+                  <ProductCards img = "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" name = 'Osman' role ='Cyber Security Expert' location ='📍KSA' />
                 </div>
               }
             />

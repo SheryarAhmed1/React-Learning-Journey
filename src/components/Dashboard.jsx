@@ -1,7 +1,7 @@
 import React from 'react';
 import { name, skills } from './ProductCards';
-const role = "Junior Full Stack Developer";
-const projects = 5;
+const role = "Providing Solutions for Your Digital Needs";
+const projects = 47;
 
 const Dashboard = () => {
   return (
@@ -9,18 +9,18 @@ const Dashboard = () => {
       <div className="flex flex-col gap-6 p-8 max-w-6xl mx-auto w-full bg-white m-5 rounded-2xl shadow-lg border border-slate-100">
         <div>
           <h1 className="text-3xl font-bold text-slate-900">Dashboard</h1>
-          <h2 className="text-lg font-semibold text-slate-700 mt-2">Hello {name}</h2>
+          <h2 className="text-lg font-semibold text-slate-700 mt-2">Hey {name}</h2>
           <span className="text-sm text-blue-600 font-medium">{role}</span>
         </div>
 
         <div>
-          <span className="text-sm font-medium text-gray-500">My Statistics</span>
+          <span className="text-sm font-medium text-gray-500">Our Statistics</span>
 
           <div className="grid grid-cols-2 md:grid-cols-3 gap-6 mt-3">
             {/* Box 1 */}
             <div className="bg-slate-50 border border-slate-200 p-4 rounded-xl shadow-sm">
-              <h3 className="text-2xl font-bold text-slate-800">{projects}</h3>
-              <span className="text-sm text-gray-500">Projects</span>
+              <h3 className="text-2xl font-bold text-slate-800">{projects}+</h3>
+              <span className="text-sm text-gray-500">Projects Completed</span>
             </div>
             {/* Box 2 */}
             <div className="bg-slate-50 border border-slate-200 p-4 rounded-xl shadow-sm">
@@ -30,7 +30,7 @@ const Dashboard = () => {
           </div>
 
           <div className="mt-6">
-            <span className="block text-sm font-medium text-gray-500 mb-3">My Skills</span>
+            <span className="block text-sm font-medium text-gray-500 mb-3">Our Services</span>
             <div className="flex flex-wrap gap-2">
               {skills.map((skill, index) => (
                 <span
