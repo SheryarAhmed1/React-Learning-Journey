@@ -1,5 +1,7 @@
 import React from 'react';
 import { name, skills } from './ProductCards';
+const role = "Junior Full Stack Developer";
+const projects = 5;
 
 const Dashboard = () => {
   return (
@@ -7,8 +9,8 @@ const Dashboard = () => {
       <div className="flex flex-col gap-6 p-8 max-w-6xl mx-auto w-full bg-white m-5 rounded-2xl shadow-lg border border-slate-100">
         <div>
           <h1 className="text-3xl font-bold text-slate-900">Dashboard</h1>
-          <h2 className="text-lg font-semibold text-slate-700 mt-2">Hello{name}</h2>
-          <span className="text-sm text-blue-600 font-medium">Junior Full Stack Developer</span>
+          <h2 className="text-lg font-semibold text-slate-700 mt-2">Hello {name}</h2>
+          <span className="text-sm text-blue-600 font-medium">{role}</span>
         </div>
 
         <div>
@@ -17,7 +19,7 @@ const Dashboard = () => {
           <div className="grid grid-cols-2 md:grid-cols-3 gap-6 mt-3">
             {/* Box 1 */}
             <div className="bg-slate-50 border border-slate-200 p-4 rounded-xl shadow-sm">
-              <h3 className="text-2xl font-bold text-slate-800">5</h3>
+              <h3 className="text-2xl font-bold text-slate-800">{projects}</h3>
               <span className="text-sm text-gray-500">Projects</span>
             </div>
             {/* Box 2 */}

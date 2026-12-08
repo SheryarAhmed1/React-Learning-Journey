@@ -7,7 +7,6 @@ import Dashboard from './components/Dashboard';
 
 const App = () => {
   return (
-    <BrowserRouter>
       <div className="min-h-screen w-full flex flex-col bg-gray-100">
         <Navbar />
 
@@ -32,7 +31,6 @@ const App = () => {
 
         <Footer />
       </div>
-    </BrowserRouter>
   );
 };
 

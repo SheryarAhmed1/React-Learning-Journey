@@ -1,5 +1,5 @@
 import React from 'react'
-export const name = ' Ali! 👋';
+export const name = 'Ali! 👋';
 export const skills = ["HTML", "CSS", "JavaScript", "React", "Bootstrap"];
 
 const ProductCards = () => {
