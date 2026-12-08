@@ -9,14 +9,14 @@ const Footer = () => {
           {/* Brand & Tagline */}
           <div className="text-center md:text-left">
             <a href="#" className="text-xl font-bold tracking-tight text-slate-900">
-              Ali<span className="text-blue-600">.dev</span>
+              Ali<span className="text-blue-600">.Dev</span>
             </a>
             <p className="mt-1 text-sm text-slate-500">
               Junior Full Stack Developer • Islamabad, Pakistan
             </p>
           </div>
 
-     
+
           {/* Social / Contact Links */}
           <div className="flex items-center gap-4 text-sm font-medium">
             <a
